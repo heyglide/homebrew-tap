@@ -1,6 +1,6 @@
 cask "glide" do
-  version "0.2.0"
-  sha256 "f78f4eae2e64cccbacd1b37ab3a4d1968bf5db7e646224c78aeeb63ab994f32d"
+  version "0.3.0"
+  sha256 "de6824d0dca4e80fa920bf7a719e8cdc768dad33fb0ec966f51cfda5983ba0ba"
 
   url "https://github.com/heyglide/glide/releases/download/v#{version}/Glide-#{version}-arm64.zip"
   name "Glide"
